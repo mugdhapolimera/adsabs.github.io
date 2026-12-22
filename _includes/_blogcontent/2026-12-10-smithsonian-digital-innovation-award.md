@@ -71,7 +71,7 @@ The Smithsonian was founded in 1846 for "the increase and diffusion of knowledge
 
 <h3 style="color: #5FBFAE;">What comes next</h3>
 
-Moving ADS users to SciX is one step in a longer effort. The collection is still most complete in astrophysics, and our main goal for 2027 is to **bring the other disciplines closer to that level**. We plan to **fill gaps in the Earth science literature** and its citations, add more **books and conference series**, and index **NASA's technical reports**. We will also keep adding **datasets and software**, so that they can be found and credited in the same way as papers.
+Moving ADS users to SciX is one step in a longer effort. The collection is still most complete in astrophysics, and our main goal for 2027 is to **bring the other disciplines closer to that level**. For Earth science, we intend to fill gaps in the literature and its citations. Across all disciplines, users can expect more books and conference series, along with NASA's technical reports. Beyond publications, we are expanding our indexing of datasets and software to make it easier for authors to credit them as they would a paper.
 
 We want SciX to work equally well for people in different fields. Users can already select a discipline, which influences how their results are ranked. We are now developing **discipline-aware search**, which will also interpret their search terms the way researchers in that field use them. We are also looking into **natural language queries** and better integration with **AI assistants**, using standards such as the Model Context Protocol (MCP).
 
