@@ -1,19 +1,127 @@
-The SciX team has received the **Smithsonian Digital Innovation Award**, part of the Smithsonian Excellence in Digital Awards 2026.
+{% if include.ads %}{% assign about = 'about' %}{% else %}{% assign about = 'scixabout' %}{% endif %}
+<p class="about-lead" style="max-width: none;">On November 16, 2026, users of the Astrophysics Data System (ADS) website, which astronomers have relied on for over 30 years, moved to Science Explorer (SciX). Three days later, at a ceremony in Washington, DC, the SciX team at the Smithsonian Astrophysical Observatory (SAO) was presented with the 2026 Digital Innovation Award, one of four Smithsonian Excellence in Digital Awards given this year.</p>
 
-## What the award recognizes
+<figure style="margin: 1.5em 0 2em; text-align: center;">
+  <img src="{{site.baseurl}}/blog/images/blog_2026-12-10-si-award-ceremony.jpg"
+      alt="Fourteen people stand in a row on a stage in front of a screen that reads 'Welcome, Smithsonian Excellence in Digital Awards'."
+      class="img-responsive"
+      style="width: 100%;">
+  <figcaption style="font-size: 0.85em; color: #8da09a; margin-top: 0.5em;">
+    Secretary Bunch with awardees at the Smithsonian Excellence in Digital Awards. SciX team members in the picture include (left to right): Paul Di Re, Mugdha Polimera, Alberto Accomazzi, Jennifer Lynn Bartlett, Anna Kelbert, Kelly Lockhart, Atilla Kaan Alkan, and Jean-Claude Paquin.
+  </figcaption>
+</figure>
 
-The category recognizes a team's ability to solve institutional challenges by applying innovative technologies, tools or processes. The citation credits SciX with expanding the long-running Astrophysics Data System beyond astronomy into the Earth, environmental, planetary and space sciences, and with connecting papers to the datasets, software, observing proposals, grants, references and citations behind them.
+The award recognizes the work of the twenty team members who extended ADS to all of the Earth and space sciences.
 
-## The team
+Many of you already use SciX to find papers and the data and software behind them. What sets it apart from ADS is its breadth: because SciX covers many fields in one place, it can bring out connections between them, such as a climate model built for Earth that was reused to study the atmosphere of an exoplanet. It builds on a service with a wide reach: in fiscal year 2025, ADS recorded 11.6 million engaged sessions from researchers in more than 100 countries.
 
-The award was given to the SciX team: Alberto Accomazzi, Kelly Lockhart, Taylor Jacovich, Mugdha Polimera, Jean-Claude Paquin, Fernanda de Macedo Alves, Tim Hostetler, Shinyi (Jennifer) Chen, Felix Grezes, Matthew Templeton, Tom Allen, Edwin Henneken, Carolyn Stern Grant, Jeffrey Pomerantz, Jennifer March, Daniel Chivvis, Jennifer Bartlett, Anna Kelbert, Paul Di Re and Atilla Kaan Alkan.
+<div class="awards-page">
+  <div class="awards-grid" style="margin: 2.5rem 0 3rem; align-items: stretch;">
+    <div class="awards-card awards-card--si awards-span-4">
+      <p class="awards-year">36 million</p>
+      <p class="awards-blurb">The collection grew about 2.5 times, to more than 36 million records, including 15 million in Earth science.</p>
+    </div>
+    <div class="awards-card awards-card--si awards-span-4">
+      <p class="awards-year">70%</p>
+      <p class="awards-blurb">More than 70% of the 2023 articles from The Astrophysical Journal have linked data products.</p>
+    </div>
+    <div class="awards-card awards-card--si awards-span-4">
+      <p class="awards-year">11.6 million</p>
+      <p class="awards-blurb">In fiscal year 2025, ADS recorded 11.6 million engaged sessions from researchers in more than 100 countries.</p>
+    </div>
+  </div>
+</div>
 
-See all of the project's recognition on our [Awards page](../../{% if include.ads %}about{% else %}scixabout{% endif %}/awards.html).
+As the PI of both ADS and SciX, I was extremely gratified to learn that our parent institution had selected us for this prize. Astronomers around the world have long valued ADS as an essential resource, but it has been little known outside that community. The transition to SciX adds two things: content that is relevant to many more Smithsonian researchers, and better connections between papers, data, and software.
 
-## Notes: Interesting exerpts from the nomination form
-A novel mirror of SI science: SciX’s expansion speaks directly to SI, whose divisions span the same sciences: the universe at SAO; the Earth's volcanoes and interior, its meteorites and minerals, and its deep-time history at NMNH; the oceans through its global marine-observatory network at TMON; climate and coastal ecosystems at SERC; the carbon cycle through STRI’s worldwide forest census. All these fields, plus the physics, engineering, and computer science beneath them, are now indexed and interconnected in SciX. 
+In announcing the award, the Excellence in Digital Awards Team summarized the innovative aspects of the project this way:
 
-From the SI’s 1846 founding charge, the increase and diffusion of knowledge, to its latest 2027 goal of harnessing the Institution's expertise to elevate science in the global discourse, SciX fulfills all of it. A free, open search engine for science in all its components is, almost verbatim, the increase and diffusion of knowledge made real.
+<div class="highlight-box highlight-box-teal">
+Rather than simply returning lists of publications, SciX connects papers to the datasets, software, observing proposals, grants, references, and citations associated with them, creating a continually growing knowledge network that helps researchers discover relationships across disciplines.
+</div>
 
-In re-imagining ADS to SciX, the team extended the depth of service for the astrophysics community to ~20 more research communities of comparable size — geology, oceanography, meteorology, climate science, glaciology, ecology, and more. "Earth science" is everything we know about our planet, from earthquakes and volcanoes to oceans, climate, rainfall, soils, and agriculture — each field has tens of thousands to millions of papers now discoverable in SciX. Along with the physics, computer science, and engineering that support these fields, SciX now covers the Earth and space science literature comprehensively.
+<h3 style="color: #5FBFAE;">What the award recognizes</h3>
 
+The Smithsonian was founded in 1846 for "the increase and diffusion of knowledge," and our nomination argued that a free, open search engine for science is close to a literal reading of that charge. Here is how SciX does that today:
+
+<div class="awards-page">
+  <div class="awards-grid" style="margin: 2.5rem 0 3rem; align-items: stretch;">
+    <div class="awards-card awards-card--sla awards-span-6">
+      <h4 class="awards-card-title">From astronomy to the Earth and space sciences</h4>
+      <p class="awards-blurb">SciX now covers geology, oceanography, meteorology, climate science, ecology, and other fields alongside astrophysics. Many of these are studied across the Smithsonian, from volcanoes and meteorites at the National Museum of Natural History to coastal ecosystems at the Smithsonian Environmental Research Center.</p>
+    </div>
+    <div class="awards-card awards-card--sla awards-span-6">
+      <h4 class="awards-card-title">Growth without losing curation</h4>
+      <p class="awards-blurb">The collection grew about 2.5 times, to more than 36 million records, including 15 million in Earth science. This meant re-engineering nearly every ingestion and curation process. We use machine learning to help assign records to disciplines, building on rules first written by our curators, so that AI supports their expertise rather than replacing it.</p>
+    </div>
+    <div class="awards-card awards-card--sla awards-span-4">
+      <h4 class="awards-card-title">Connections, not just papers</h4>
+      <p class="awards-blurb">SciX links articles to the datasets, software, observing proposals, and grants behind them. More than 70% of the 2023 articles from The Astrophysical Journal have linked data products. These links help researchers find and reuse data, and help funders see the impact of what they support.</p>
+    </div>
+    <div class="awards-card awards-card--sla awards-span-4">
+      <h4 class="awards-card-title">Continuity for existing users</h4>
+      <p class="awards-blurb">ADS accounts, settings, saved libraries, and alerts moved to SciX on November 16, 2026. Existing ADS links and queries now redirect to the matching SciX pages.</p>
+    </div>
+    <div class="awards-card awards-card--sla awards-span-4">
+      <h4 class="awards-card-title">Open to everyone</h4>
+      <p class="awards-blurb">SciX is free and does not require a login to search. Our code is open source, our API is free, and any AI models and datasets we develop for our curation tasks are made openly available for others to build on.</p>
+    </div>
+  </div>
+</div>
+
+<h3 style="color: #5FBFAE;">What comes next</h3>
+
+Moving ADS users to SciX is one step in a longer effort. The collection is still most complete in astrophysics, and our main goal for 2027 is to **bring the other disciplines closer to that level**. We plan to **fill gaps in the Earth science literature** and its citations, add more **books and conference series**, and index **NASA's technical reports**. We will also keep adding **datasets and software**, so that they can be found and credited in the same way as papers.
+
+We want SciX to work equally well for people in different fields. Users can already select a discipline, which influences how their results are ranked. We are now developing **discipline-aware search**, which will also interpret their search terms the way researchers in that field use them. We are also looking into **natural language queries** and better integration with **AI assistants**, using standards such as the Model Context Protocol (MCP).
+
+<div class="highlight-box highlight-box-yellow">
+As more researchers turn to these tools, we aim for SciX to be a foundation they can trust, where every result leads back to the papers, data, and software it came from.
+</div>
+
+<h3 style="color: #5FBFAE;">About the awards</h3>
+
+The Smithsonian Excellence in Digital Awards <a href="https://torch.si.edu/2024/08/2024-smithsonian-excellence-in-digital-awards">began in 2024</a> and are run by the Smithsonian's Office of Digital and Innovation. They recognize the digital work of staff in four categories: Digital Impact, Digital Innovation, Digital Changemaker, and Digital Rising Star.
+
+Teams nominated for the Digital Innovation Award answer two questions: how they used creative thinking to introduce new digital solutions or rethink existing processes, and how their work contributed to the Smithsonian's digital landscape and its long-term success.
+
+This year, eleven external reviewers scored forty nominations using a standard rubric, and one winner was selected in each category. The reviewers came from institutions including the Metropolitan Museum of Art, the National Gallery of Art, the J. Paul Getty Trust, the American Institute of Physics, and George Mason University.
+
+<h3 style="color: #5FBFAE;">Thank you</h3>
+
+The award belongs to the whole <a href="../../{{ about }}/team/">team</a>:
+
+<div class="awards-page">
+  <div class="awards-card awards-card--si awards-card--hero" style="margin-bottom: 2.5rem;">
+    <ul class="awards-honoree-list">
+      <li>Alberto Accomazzi</li>
+      <li>Atilla Kaan Alkan</li>
+      <li>Thomas Allen</li>
+      <li>Jennifer Bartlett</li>
+      <li>Shinyi Chen</li>
+      <li>Daniel Chivvis</li>
+      <li>Fernanda de Macedo Alves</li>
+      <li>Paul Di Re</li>
+      <li>Carolyn Grant</li>
+      <li>Felix Grezes</li>
+      <li>Edwin Henneken</li>
+      <li>Tim Hostetler</li>
+      <li>Taylor Jacovich</li>
+      <li>Anna Kelbert</li>
+      <li>Jennifer March</li>
+      <li>Kelly Lockhart</li>
+      <li>Jean-Claude Paquin</li>
+      <li>Mugdha Polimera</li>
+      <li>Jeffrey Pomerantz</li>
+      <li>Matthew Templeton</li>
+    </ul>
+  </div>
+</div>
+
+We also acknowledge the contributions of our associates Suze Kundu, Michael J. Kurtz, Pavlos Protopapas, Sergi Blanco-Cuaresma, and Stephanie Jarmak.
+
+We are also grateful to NASA, which funds this work, and to the <a href="../../{{ about }}/adsug/adsug">ADS users group</a>, <a href="../../scixabout/advisory_board/">SciX Advisory Board members</a>, <a href="../../{{ about }}/ambassador/">Lead Ambassadors</a>, and users who tell us what works and what does not. If you have not tried SciX yet, you can start at <a href="https://scixplorer.org">scixplorer.org</a>. We read every feedback message we receive.
+
+See all of the project's recognition on our <a href="../../{{ about }}/awards.html">Awards page</a>.
+
+{% include photobook.html book="si-award-2026" %}
