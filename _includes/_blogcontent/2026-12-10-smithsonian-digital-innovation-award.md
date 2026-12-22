@@ -42,7 +42,7 @@ Rather than simply returning lists of publications, SciX connects papers to the 
 
 <h3 style="color: #5FBFAE;">What the award recognizes</h3>
 
-The Smithsonian was founded in 1846 for "the increase and diffusion of knowledge," and our nomination argued that a free, open search engine for science is close to a literal reading of that charge. Here is how SciX does that today:
+The Smithsonian was founded in 1846 for "the increase and diffusion of knowledge," and our nomination argued that a free, open search engine for science is close to a literal reading of that charge. Here is what that looks like for SciX today:
 
 <div class="awards-page">
   <div class="awards-grid" style="margin: 2.5rem 0 3rem; align-items: stretch;">
